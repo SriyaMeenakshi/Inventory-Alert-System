@@ -18,7 +18,7 @@ This project solves the "Last-Mile Visibility Gap" by centralizing inventory log
 * **📦 Smart Reorder Calculation:** Suggests optimal reorder quantities based on average daily usage and lead time.
 
 ## 🛠️ Technology Stack
-This project is built 100% inside Snowflake.
+This project is built 100% inside Snowflake .
 
 * **Database:** Snowflake (Storage for logs and dimension tables).
 * **Data Pipeline:** Snowflake **Dynamic Tables** (Auto-refreshing business logic).
